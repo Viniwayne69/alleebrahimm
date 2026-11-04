@@ -15,11 +15,10 @@ export type CardLink = {
 export const SITE_URL = 'https://allebrahimsite.vercel.app/';
 
 export const links: CardLink[] = [
-  { id: 'virada', textoLinha1: 'Quero participar da', destaque: 'VIRADA DE VENDAS', data: '04/11', variante: 'wine', href: 'https://viradadevendas.vercel.app/?utm_source=instagram&utm_medium=organic&utm_campaign=linktree-bio-virada-de-vendas-04-11' },
-  { id: 'empresa', textoLinha1: 'Quero treinamento só', textoLinha2: 'para a minha empresa', variante: 'orange', href: 'https://wa.me/558199369935?text=Ol%C3%A1!%20Quero%20um%20treinamento%20s%C3%B3%20para%20a%20minha%20empresa.' },
-  { id: 'vendedores', textoLinha1: 'Próximo treinamento', textoLinha2: 'para ', destaque: 'VENDEDORES', data: '11/11', variante: 'gold', href: 'https://pe.loja.sebrae.com.br/treinamento-de-vendas-ev-931677' },
-  { id: 'garcons', textoLinha1: 'Próximo treinamento', textoLinha2: 'para ', destaque: 'GARÇONS', data: '16/11', variante: 'cream', href: 'https://pe.loja.sebrae.com.br/profissionalismo-a-mesa-habilidades-para-garcons-de-sucesso-ev-931692' },
+  { id: 'apaixonados', textoLinha1: 'Quero participar do', destaque: 'APAIXONADOS POR VENDAS', data: '11/11', variante: 'wine', href: `${SITE_URL}apaixonados-por-vendas?utm_source=instagram&utm_medium=organic&utm_campaign=linktree-bio-apaixonados-por-vendas-11-11` },
+  { id: 'mesa-estrategica', textoLinha1: 'Próximo treinamento', destaque: 'MESA ESTRATÉGICA', data: '15/12', variante: 'gold', href: `${SITE_URL}mesa-estrategica?utm_source=instagram&utm_medium=organic&utm_campaign=linktree-bio-mesa-estrategica-15-12` },
+  { id: 'profissionalismo', textoLinha1: 'Próximo treinamento', destaque: 'PROFISSIONALISMO À MESA', data: '16/11', variante: 'cream', href: `${SITE_URL}profissionalismo-a-mesa?utm_source=instagram&utm_medium=organic&utm_campaign=linktree-bio-profissionalismo-a-mesa-16-11` },
+  { id: 'sobre', textoLinha1: 'Conheça mais sobre', textoLinha2: 'Allê Ebrahim', variante: 'orange', href: SITE_URL },
   { id: 'duvidas', textoLinha1: 'Quero tirar dúvidas', variante: 'outline', href: 'https://wa.me/558199369935?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20algumas%20d%C3%BAvidas.', tom: 'deep' },
-  { id: 'site', textoLinha1: 'Conheça o site da Allê', variante: 'outline', href: SITE_URL, somenteDesktop: true, tom: 'wine' },
 ];
 
