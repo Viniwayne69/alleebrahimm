@@ -15,8 +15,7 @@ export type CardLink = {
 export const SITE_URL = 'https://allebrahimsite.vercel.app/';
 
 export const links: CardLink[] = [
-  { id: 'apaixonados-recife', textoLinha1: 'Quero participar do', destaque: 'APAIXONADOS POR VENDAS · RECIFE', data: '02/12', variante: 'wine', href: `${SITE_URL}apaixonados-por-vendas-recife?utm_source=instagram&utm_medium=organic&utm_campaign=linktree-bio-apaixonados-por-vendas-recife-02-12` },
-  { id: 'apaixonados-carpina', textoLinha1: 'Próximo treinamento', destaque: 'APAIXONADOS POR VENDAS · CARPINA', data: '02/12', variante: 'cream', href: `${SITE_URL}apaixonados-por-vendas-carpina?utm_source=instagram&utm_medium=organic&utm_campaign=linktree-bio-apaixonados-por-vendas-carpina-02-12` },
+  { id: 'reservar-2027', textoLinha1: 'Quero reservar', destaque: 'PARA 2027', variante: 'wine', href: 'https://wa.me/558199369935?text=Ol%C3%A1!%20Quero%20reservar%20para%202027.' },
   { id: 'mesa-estrategica', textoLinha1: 'Próximo treinamento', destaque: 'MESA ESTRATÉGICA', data: '15/12', variante: 'gold', href: `${SITE_URL}mesa-estrategica?utm_source=instagram&utm_medium=organic&utm_campaign=linktree-bio-mesa-estrategica-15-12` },
   { id: 'sobre', textoLinha1: 'Conheça mais sobre', textoLinha2: 'Allê Ebrahim', variante: 'orange', href: SITE_URL },
   { id: 'duvidas', textoLinha1: 'Quero tirar dúvidas', variante: 'outline', href: 'https://wa.me/558199369935?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20algumas%20d%C3%BAvidas.', tom: 'deep' },
