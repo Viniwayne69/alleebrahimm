@@ -55,7 +55,7 @@ body {
   --block-gap: clamp(6px, 1.5svh, 16px);
   --btn-gap: clamp(6px, 1.2svh, 10px);
   --btn-height: clamp(44px, 7svh, 62px);
-  --btn-font: clamp(14px, 2.1svh, 17px);
+  --btn-font: clamp(15px, min(2.9svh, 5.4vw), 22px);
   --h1-font: clamp(16px, 2.6svh, 21px);
   position: relative;
   z-index: 1;
@@ -183,13 +183,13 @@ nav ul {
 .outline.tone-wine { background: linear-gradient(110deg, color-mix(in srgb, var(--wine) 68%, black), color-mix(in srgb, var(--wine) 56%, black)); border-color: var(--mustard); color: var(--mustard); }
 .outline.tone-deep .button-copy, .outline.tone-wine .button-copy { font-weight: 600; }
 .date {
-  flex: 0 0 62px;
+  flex: 0 0 70px;
   padding: 3px 5px;
   border-radius: 9px;
   background: var(--petroleum);
   color: var(--warm-white);
   text-align: center;
-  font-size: 19px;
+  font-size: 22px;
   font-weight: 700;
   line-height: 1.1;
 }
@@ -211,9 +211,9 @@ nav li { display: flex; animation: enter 400ms ease backwards; animation-delay: 
 
 @media (max-width: 374px) {
   .link-button { padding-left: 18px; gap: 8px; }
-  .button-copy { font-size: min(var(--btn-font), 16px); }
+  .button-copy { font-size: min(var(--btn-font), 18px); }
   h1 { font-size: min(var(--h1-font), 20px); }
-  .date { flex-basis: 54px; font-size: 16px; }
+  .date { flex-basis: 56px; font-size: 17px; }
 }
 @media (max-width: 319px) {
   .card { padding-inline: 10px; }
